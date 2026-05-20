@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دفاع اجتماعي ريموو</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='transparent'/%3E%3C/svg%3E">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page-shell">
+        <div class="page-bg"></div>
+
+        <header class="app-header">
+            <h1>دفاع اجتماعي</h1>
+        </header>
+
+        <main class="quiz-shell">
+            <section class="quiz-frame glass-card">
+                <div class="bebo-wrapper">
+                    <div id="bebo-bubble" class="bebo-bubble active">مرحبا اسمي ريموو</div>
+                    <div id="bebo-robot" class="bebo-robot">
+                        <div class="bow-knot"></div>
+                        <div class="eyes-container">
+                            <div class="eye"></div>
+                            <div class="eye"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="quiz-ui" class="quiz-ui">
+                    <div class="question-head">
+                        <div class="question-meta">سؤال <span id="current-idx">01</span> / <span id="total-idx">50</span></div>
+                        <div id="question-text" class="question-text"></div>
+                    </div>
+
+                    <div class="actions-row">
+                        <div class="hint-group">
+                            <button type="button" class="btn btn-outline" onclick="toggleHint()">تلميح</button>
+                            <div id="hint-panel" class="hint-display">
+                                <div id="hint-text" class="hint-text"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="options-container" class="options-grid"></div>
+
+                    <div class="pager-row">
+                        <button id="btn-prev" type="button" class="btn btn-secondary" onclick="handleBack()">السابق</button>
+                        <button id="next-btn" type="button" class="btn btn-primary" onclick="handleNext()">التالي</button>
+                        <button type="button" id="btn-skip" class="btn btn-text" onclick="handleSkip()">تخطي</button>
+                    </div>
+                </div>
+
+                <div id="result-view" class="result-view hidden">
+                    <div class="result-card">
+                        <svg class="result-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 2.5l2.44 4.95 5.48.8-3.96 3.86.94 5.47L12 15.87l-4.9 2.58.94-5.47L4.08 8.25l5.48-.8L12 2.5z"/>
+                        </svg>
+                        <h2 id="final-bebo-title">نتيجتك</h2>
+                        <div class="result-grid">
+                            <div class="result-box">
+                                <span class="result-label">الدرجة</span>
+                                <span id="final-raw-score" class="result-value"></span>
+                            </div>
+                            <div class="result-box">
+                                <span class="result-label">النسبة</span>
+                                <span id="final-pct" class="result-value"></span>
+                            </div>
+                        </div>
+                        <p id="final-feedback" class="result-text"></p>
+                        <button class="btn btn-primary" onclick="location.reload()">اعادة الاختبار</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="app-footer">
+            <p class="footer-credit">By Developer Belal Mohamed & Remoo</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
